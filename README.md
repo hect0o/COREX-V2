@@ -2,7 +2,7 @@
 
 ## Requirements
 
--   **Python 3.11** (recommended)
+-   **Python 3.11** (NEEDED)
 
 ## Install the required packages
 
